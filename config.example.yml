@@ -1,0 +1,9 @@
+smtp:
+  host: smtp.mail.ru
+  port: 587
+  username: bebebe@mail.ru
+  password: super_secret_mail_app_password
+
+sender:
+  email: bebebe@mail.ru
+  name: Mail Templates Tester
